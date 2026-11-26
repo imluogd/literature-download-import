@@ -1,0 +1,7 @@
+{
+  "name": "literature-download",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Download papers by DOI or title through USTC WebVPN",
+  "dependencies": { "playwright-core": "^1.64.1" }
+}
